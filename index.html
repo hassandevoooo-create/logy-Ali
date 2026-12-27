@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>صدقة جارية — لوجي و علي د</title>
+  <title>صدقة جارية — لوجي وعلي أحمد صالح</title>
   <style>
     :root {
-      --green: #0d3b2e;
-      --green-dark: #07241c;
+      --blue: #0f3b66;
+      --blue-dark: #09223d;
       --gold: #d4af37;
       --gold-soft: #f5ecd0;
-      --bg: #f6f7f5;
+      --bg: #f4f7fb;
       --card: #ffffff;
-      --text: #1c2421;
-      --muted: #5c6b64;
-      --border: #e2e7e4;
+      --text: #162433;
+      --muted: #586a7d;
+      --border: #dce5ef;
     }
     * { box-sizing: border-box; }
     body {
@@ -22,31 +22,59 @@
       font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.7;
+      line-height: 1.75;
     }
     .container {
-      max-width: 720px;
+      max-width: 740px;
       margin: 0 auto;
       padding: 16px;
     }
     .hero {
-      background: linear-gradient(160deg, var(--green), var(--green-dark));
+      background: linear-gradient(160deg, var(--blue), var(--blue-dark));
       color: #fff;
       border-radius: 20px;
       padding: 24px 18px;
       text-align: center;
-      box-shadow: 0 10px 30px rgba(13, 59, 46, 0.16);
+      box-shadow: 0 10px 30px rgba(15, 59, 102, 0.18);
+    }
+    .top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px 12px;
+      margin-bottom: 14px;
     }
     .badge {
       display: inline-block;
-      background: rgba(212, 175, 55, 0.16);
-      border: 1px solid rgba(212, 175, 55, 0.5);
+      background: rgba(212, 175, 55, 0.18);
+      border: 1px solid rgba(212, 175, 55, 0.55);
       color: var(--gold-soft);
       padding: 4px 14px;
       border-radius: 999px;
       font-size: 13px;
-      margin-bottom: 12px;
+      font-weight: 700;
     }
+    .credit {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      color: var(--gold-soft);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      direction: ltr;
+    }
+    .credit a {
+      color: var(--gold);
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .credit a:hover { text-decoration: underline; }
     .title-top {
       font-size: 15px;
       color: var(--gold-soft);
@@ -72,20 +100,20 @@
       object-fit: cover;
       border-radius: 50%;
       display: block;
-      background: #eee;
+      background: #e9eef4;
     }
     .dates {
       font-size: 14px;
-      color: #e7efe9;
+      color: #e6eef7;
       margin-bottom: 12px;
     }
     .hero-dua {
       background: rgba(255, 255, 255, 0.08);
-      border: 1px dashed rgba(212, 175, 55, 0.55);
+      border: 1px dashed rgba(212, 175, 55, 0.6);
       border-radius: 14px;
       padding: 12px 14px;
       font-size: 15px;
-      color: #f9fbfa;
+      color: #f8fbff;
     }
     .card {
       background: var(--card);
@@ -113,12 +141,11 @@
       align-items: center;
       gap: 6px;
     }
-    .btn-gold { background: var(--gold); color: var(--green-dark); }
-    .btn-green { background: var(--green); color: #fff; }
+    .btn-gold { background: var(--gold); color: var(--blue-dark); }
     .btn-outline {
       background: transparent;
-      color: var(--green);
-      border: 1px solid var(--green);
+      color: var(--blue);
+      border: 1px solid var(--blue);
     }
     .tabs {
       display: grid;
@@ -132,21 +159,21 @@
       border-radius: 12px;
       padding: 10px 8px;
       font-weight: 700;
-      color: var(--green);
+      color: var(--blue);
       cursor: pointer;
       font-size: 14px;
     }
     .tab.active {
-      background: var(--green);
+      background: var(--blue);
       color: #fff;
-      border-color: var(--green);
+      border-color: var(--blue);
     }
     .item {
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 14px;
       margin-bottom: 10px;
-      background: #fcfdfb;
+      background: #fafcff;
     }
     .item-actions {
       display: flex;
@@ -157,15 +184,15 @@
     }
     .counter-btn {
       background: var(--gold-soft);
-      color: var(--green-dark);
-      border: 1px solid rgba(212, 175, 55, 0.6);
+      color: var(--blue-dark);
+      border: 1px solid rgba(212, 175, 55, 0.65);
       border-radius: 10px;
       padding: 6px 12px;
       font-weight: 700;
       cursor: pointer;
     }
     .tasbeeh-box {
-      background: linear-gradient(160deg, var(--green), var(--green-dark));
+      background: linear-gradient(160deg, var(--blue), var(--blue-dark));
       color: #fff;
       border-radius: 18px;
       padding: 18px;
@@ -183,20 +210,37 @@
       color: var(--muted);
       margin-top: 8px;
     }
+    .footer-wa {
+      text-align: center;
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .footer-wa a {
+      color: var(--blue);
+      font-weight: 700;
+      text-decoration: none;
+    }
   </style>
 </head>
 <body>
   <main class="container">
     <section class="hero">
-      <div class="badge">صدقة جارية مستمرة</div>
-      <div class="title-top">المغفور لهم بإذن الله :</div>
-      <h1 class="name">لوجي احمد صالح - علي احمد صالح</h1>
-      <div class="avatar-wrap">
-        <img id="motherPhoto" src="photo.jpg" alt="حنان السيد العربي إبراهيم" onerror="this.style.display='none';" />
+      <div class="top-bar">
+        <div class="badge">صدقة جارية مستمرة</div>
+        <div class="credit">
+          <span>designed by : ahmed hassan developer</span>
+          <a href="https://wa.me/201006114020" target="_blank" rel="noopener noreferrer">01006114020</a>
+        </div>
       </div>
-      <div class="dates">تاريخ الوفاة: 07 سبتمبر 2026 م </div>
+      <div class="title-top">المغفور لهما بإذن الله :</div>
+      <h1 class="name">لوجي أحمد صالح - علي أحمد صالح</h1>
+      <div class="avatar-wrap">
+        <img id="memorialPhoto" src="photo.jpg" alt="لوجي وعلي أحمد صالح" onerror="this.style.display='none';" />
+      </div>
+      <div class="dates">تاريخ الوفاة: 07 سبتمبر 2026 م</div>
       <div class="hero-dua">
-        اللهم ارحم لوجي وعلي رحمة واسعة، واغفر لهم، واجعل قبرهم روضة من رياض الجنة، وأسكنهم الفردوس الأعلى.
+        اللهم ارحم لوجي وعلي رحمة واسعة، واغفر لهما، واجعل قبرهما روضة من رياض الجنة، وأسكنهما الفردوس الأعلى.
       </div>
     </section>
 
@@ -215,7 +259,7 @@
     </section>
 
     <div class="tabs" role="tablist">
-      <button class="tab active" data-tab="duas" type="button">أدعية </button>
+      <button class="tab active" data-tab="duas" type="button">أدعية</button>
       <button class="tab" data-tab="morning" type="button">أذكار الصباح</button>
       <button class="tab" data-tab="evening" type="button">أذكار المساء</button>
     </div>
@@ -224,35 +268,59 @@
 
     <section class="tasbeeh-box">
       <div class="item-actions" style="justify-content:center; margin-top:0;">
-        <button class="counter-btn" data-phrase="اللهم اغفر لها وارحمها" type="button">اللهم اغفر لهم وارحمهم</button>
+        <button class="counter-btn" data-phrase="اللهم اغفر لهما وارحمهما" type="button">اللهم اغفر لهما وارحمهما</button>
         <button class="counter-btn" data-phrase="سبحان الله وبحمده" type="button">سبحان الله وبحمده</button>
         <button class="counter-btn" data-phrase="أستغفر الله العظيم" type="button">أستغفر الله العظيم</button>
       </div>
-      <div class="status" id="tasbeehPhrase" style="color:var(--gold-soft); font-size:16px; margin-top:12px;">اللهم اغفر لها وارحمها</div>
+      <div class="status" id="tasbeehPhrase" style="color:var(--gold-soft); font-size:16px; margin-top:12px;">اللهم اغفر لهما وارحمهما</div>
       <div class="tasbeeh-count" id="tasbeehCount">0</div>
       <div class="item-actions" style="justify-content:center;">
         <button class="btn btn-gold" id="tasbeehAdd" type="button">اضغط للتسبيح</button>
         <button class="btn btn-outline" id="tasbeehReset" type="button" style="color:#fff; border-color:#fff;">تصفير العداد</button>
       </div>
     </section>
+
+    <div class="footer-wa">
+      تواصل واتساب: <a href="https://wa.me/201006114020" target="_blank" rel="noopener noreferrer">01006114020</a>
+    </div>
   </main>
 
   <script>
     const DATA = {
       duas: [
-        { text: "اللهم اغفر لـ (لوجي وعلي) وارحمهم، وعافهم واعف عنهم، وأكرم نزلهم ووسع مدخلهم واغسلهم بالماء والثلج والبرد.", target: 1 },
-        { text: "اللهم اجعل قبر (لوجي و علي) روضة من رياض الجنة، ولا تجعله حفرة من حفر النار.", target: 1 },
-        { text: "اللهم أنزل الصبر والسكينة على قلوبنا لفراقهم، واجمعنا بهم في جنات النعيم.", target: 1 }
+        { text: "اللهم اغفر لـ (لوجي وعلي) وارحمهما، وعافهما واعف عنهما، وأكرم نزلهما ووسع مدخلهما واغسلهما بالماء والثلج والبرد.", target: 1 },
+        { text: "اللهم اجعل قبر (لوجي وعلي) روضة من رياض الجنة، ولا تجعله حفرة من حفر النار.", target: 1 },
+        { text: "اللهم أنزل الصبر والسكينة على قلوبنا لفراقهما، واجمعنا بهما في جنات النعيم.", target: 1 }
       ],
       morning: [
-        { text: "أصبحنا وأصبح الملك لله، والحمد لله، لا إله إلا الله وحده لا شريك له.", target: 1 },
+        { text: "أعوذ بالله من الشيطان الرجيم، وقراءة آية الكرسي وسور الإخلاص والفلق والناس (ثلاث مرات).", target: 3 },
+        { text: "أصبحنا وأصبح الملك لله، والحمد لله، لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير.", target: 1 },
         { text: "اللهم بك أصبحنا، وبك أمسينا، وبك نحيا، وبك نموت وإليك النشور.", target: 1 },
-        { text: "سبحان الله وبحمده: عدد خلقه، ورضا نفسه، وزنة عرشه، ومداد كلماته.", target: 3 }
+        { text: "اللهم أنت ربي لا إله إلا أنت، خلقتني وأنا عبدك، وأنا على عهدك ووعدك ما استطعت (سيد الاستغفار).", target: 1 },
+        { text: "اللهم إني أصبحت أشهدك وأشهد حملة عرشك وملائكتك وجميع خلقك أنك أنت الله لا إله إلا أنت.", target: 4 },
+        { text: "اللهم ما أصبح بي من نعمة أو بأحد من خلقك فمنك وحدك لا شريك لك، فلك الحمد ولك الشكر.", target: 1 },
+        { text: "اللهم عافني في بدني، اللهم عافني في سمعي، اللهم عافني في بصري، لا إله إلا أنت.", target: 3 },
+        { text: "حسبي الله لا إله إلا هو عليه توكلت وهو رب العرش العظيم.", target: 7 },
+        { text: "بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم.", target: 3 },
+        { text: "رضيت بالله ربًا، وبالإسلام دينًا، وبمحمد ﷺ نبيًا.", target: 3 },
+        { text: "يا حي يا قيوم برحمتك أستغيث أصلح لي شأني كله ولا تكلني إلى نفسي طرفة عين.", target: 1 },
+        { text: "سبحان الله وبحمده: عدد خلقه، ورضا نفسه، وزنة عرشه، ومداد كلماته.", target: 3 },
+        { text: "اللهم صل وسلم على نبينا محمد.", target: 10 }
       ],
       evening: [
-        { text: "أمسينا وأمسى الملك لله، والحمد لله، لا إله إلا الله وحده لا شريك له.", target: 1 },
+        { text: "أعوذ بالله من الشيطان الرجيم، وقراءة آية الكرسي وسور الإخلاص والفلق والناس (ثلاث مرات).", target: 3 },
+        { text: "أمسينا وأمسى الملك لله، والحمد لله، لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير.", target: 1 },
         { text: "اللهم بك أمسينا، وبك أصبحنا، وبك نحيا، وبك نموت وإليك المصير.", target: 1 },
-        { text: "أعوذ بكلمات الله التامات من شر ما خلق.", target: 3 }
+        { text: "اللهم أنت ربي لا إله إلا أنت، خلقتني وأنا عبدك، وأنا على عهدك ووعدك ما استطعت (سيد الاستغفار).", target: 1 },
+        { text: "اللهم إني أمسيت أشهدك وأشهد حملة عرشك وملائكتك وجميع خلقك أنك أنت الله لا إله إلا أنت.", target: 4 },
+        { text: "اللهم ما أمسى بي من نعمة أو بأحد من خلقك فمنك وحدك لا شريك لك، فلك الحمد ولك الشكر.", target: 1 },
+        { text: "اللهم عافني في بدني، اللهم عافني في سمعي، اللهم عافني في بصري، لا إله إلا أنت.", target: 3 },
+        { text: "حسبي الله لا إله إلا هو عليه توكلت وهو رب العرش العظيم.", target: 7 },
+        { text: "أعوذ بكلمات الله التامات من شر ما خلق.", target: 3 },
+        { text: "بسم الله الذي لا يضر مع اسمه شيء في الأرض ولا في السماء وهو السميع العليم.", target: 3 },
+        { text: "رضيت بالله ربًا، وبالإسلام دينًا، وبمحمد ﷺ نبيًا.", target: 3 },
+        { text: "يا حي يا قيوم برحمتك أستغيث أصلح لي شأني كله ولا تكلني إلى نفسي طرفة عين.", target: 1 },
+        { text: "اللهم صل وسلم على نبينا محمد.", target: 10 }
       ]
     };
 
