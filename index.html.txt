@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>صدقة جارية — حنان السيد العربي إبراهيم</title>
+  <style>
+    :root {
+      --green: #0d3b2e;
+      --green-dark: #07241c;
+      --gold: #d4af37;
+      --gold-soft: #f5ecd0;
+      --bg: #f6f7f5;
+      --card: #ffffff;
+      --text: #1c2421;
+      --muted: #5c6b64;
+      --border: #e2e7e4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 16px;
+    }
+    .hero {
+      background: linear-gradient(160deg, var(--green), var(--green-dark));
+      color: #fff;
+      border-radius: 20px;
+      padding: 24px 18px;
+      text-align: center;
+      box-shadow: 0 10px 30px rgba(13, 59, 46, 0.16);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(212, 175, 55, 0.16);
+      border: 1px solid rgba(212, 175, 55, 0.5);
+      color: var(--gold-soft);
+      padding: 4px 14px;
+      border-radius: 999px;
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+    .title-top {
+      font-size: 15px;
+      color: var(--gold-soft);
+      margin-bottom: 6px;
+    }
+    .name {
+      font-size: 24px;
+      font-weight: 700;
+      margin: 0 0 14px;
+    }
+    .avatar-wrap {
+      width: 148px;
+      height: 148px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      padding: 4px;
+      background: var(--gold);
+      overflow: hidden;
+    }
+    .avatar-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      display: block;
+      background: #eee;
+    }
+    .dates {
+      font-size: 14px;
+      color: #e7efe9;
+      margin-bottom: 12px;
+    }
+    .hero-dua {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px dashed rgba(212, 175, 55, 0.55);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 15px;
+      color: #f9fbfa;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      margin-top: 14px;
+    }
+    .radio-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .btn {
+      border: 0;
+      border-radius: 12px;
+      padding: 10px 16px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .btn-gold { background: var(--gold); color: var(--green-dark); }
+    .btn-green { background: var(--green); color: #fff; }
+    .btn-outline {
+      background: transparent;
+      color: var(--green);
+      border: 1px solid var(--green);
+    }
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .tab {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 8px;
+      font-weight: 700;
+      color: var(--green);
+      cursor: pointer;
+      font-size: 14px;
+    }
+    .tab.active {
+      background: var(--green);
+      color: #fff;
+      border-color: var(--green);
+    }
+    .item {
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      margin-bottom: 10px;
+      background: #fcfdfb;
+    }
+    .item-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+      align-items: center;
+    }
+    .counter-btn {
+      background: var(--gold-soft);
+      color: var(--green-dark);
+      border: 1px solid rgba(212, 175, 55, 0.6);
+      border-radius: 10px;
+      padding: 6px 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .tasbeeh-box {
+      background: linear-gradient(160deg, var(--green), var(--green-dark));
+      color: #fff;
+      border-radius: 18px;
+      padding: 18px;
+      margin-top: 14px;
+      text-align: center;
+    }
+    .tasbeeh-count {
+      font-size: 42px;
+      font-weight: 800;
+      color: var(--gold);
+      margin: 8px 0;
+    }
+    .status {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 8px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <div class="badge">صدقة جارية مستمرة</div>
+      <div class="title-top">المغفور لها بإذن الله :</div>
+      <h1 class="name">حنان السيد العربي إبراهيم</h1>
+      <div class="avatar-wrap">
+        <img id="motherPhoto" src="photo.jpg" alt="حنان السيد العربي إبراهيم" onerror="this.style.display='none';" />
+      </div>
+      <div class="dates">تاريخ الوفاة: 18 ديسمبر 2026 م — 8 رجب 1448 هـ (تقريبي)</div>
+      <div class="hero-dua">
+        اللهم ارحم والدتي حنان السيد العربي إبراهيم رحمة واسعة، واغفر لها، واجعل قبرها روضة من رياض الجنة، وأسكنها الفردوس الأعلى.
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="radio-row">
+        <div>
+          <strong>إذاعة القرآن الكريم (بث مباشر)</strong>
+          <div class="status" id="radioStatus">اضغط للاستماع (لا يتم التحميل تلقائيًا لتسريع الفتح)</div>
+        </div>
+        <div class="item-actions">
+          <button class="btn btn-gold" id="toggleRadioBtn" type="button">تشغيل البث</button>
+          <a class="btn btn-outline" href="https://Qurango.net/radio/cairo" target="_blank" rel="noopener noreferrer">فتح في متصفح خارجي</a>
+        </div>
+      </div>
+      <audio id="quranAudio" preload="none"></audio>
+    </section>
+
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="duas" type="button">أدعية الفقيدة</button>
+      <button class="tab" data-tab="morning" type="button">أذكار الصباح</button>
+      <button class="tab" data-tab="evening" type="button">أذكار المساء</button>
+    </div>
+
+    <section class="card" id="contentBox"></section>
+
+    <section class="tasbeeh-box">
+      <div class="item-actions" style="justify-content:center; margin-top:0;">
+        <button class="counter-btn" data-phrase="اللهم اغفر لها وارحمها" type="button">اللهم اغفر لها وارحمها</button>
+        <button class="counter-btn" data-phrase="سبحان الله وبحمده" type="button">سبحان الله وبحمده</button>
+        <button class="counter-btn" data-phrase="أستغفر الله العظيم" type="button">أستغفر الله العظيم</button>
+      </div>
+      <div class="status" id="tasbeehPhrase" style="color:var(--gold-soft); font-size:16px; margin-top:12px;">اللهم اغفر لها وارحمها</div>
+      <div class="tasbeeh-count" id="tasbeehCount">0</div>
+      <div class="item-actions" style="justify-content:center;">
+        <button class="btn btn-gold" id="tasbeehAdd" type="button">اضغط للتسبيح</button>
+        <button class="btn btn-outline" id="tasbeehReset" type="button" style="color:#fff; border-color:#fff;">تصفير العداد</button>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const DATA = {
+      duas: [
+        { text: "اللهم اغفر لـ (حنان السيد العربي إبراهيم) وارحمها، وعافها واعف عنها، وأكرم نزلها ووسع مدخلها، واغسلها بالماء والثلج والبرد.", target: 1 },
+        { text: "اللهم اجعل قبر (حنان السيد العربي إبراهيم) روضة من رياض الجنة، ولا تجعله حفرة من حفر النار.", target: 1 },
+        { text: "اللهم أنزل الصبر والسكينة على قلوبنا لفراقها، واجمعنا بها في جنات النعيم.", target: 1 }
+      ],
+      morning: [
+        { text: "أصبحنا وأصبح الملك لله، والحمد لله، لا إله إلا الله وحده لا شريك له.", target: 1 },
+        { text: "اللهم بك أصبحنا، وبك أمسينا، وبك نحيا، وبك نموت وإليك النشور.", target: 1 },
+        { text: "سبحان الله وبحمده: عدد خلقه، ورضا نفسه، وزنة عرشه، ومداد كلماته.", target: 3 }
+      ],
+      evening: [
+        { text: "أمسينا وأمسى الملك لله، والحمد لله، لا إله إلا الله وحده لا شريك له.", target: 1 },
+        { text: "اللهم بك أمسينا، وبك أصبحنا، وبك نحيا، وبك نموت وإليك المصير.", target: 1 },
+        { text: "أعوذ بكلمات الله التامات من شر ما خلق.", target: 3 }
+      ]
+    };
+
+    const STREAM_URLS = [
+      "https://stream.radiojar.com/8s5u5tpdtwzuv",
+      "https://backup.qurango.net/radio/cairo"
+    ];
+
+    let currentTab = "duas";
+    let streamIndex = 0;
+    let isPlaying = false;
+    let tasbeehCount = 0;
+
+    const audio = document.getElementById("quranAudio");
+    const radioBtn = document.getElementById("toggleRadioBtn");
+    const radioStatus = document.getElementById("radioStatus");
+    const contentBox = document.getElementById("contentBox");
+
+    function renderTab() {
+      const list = DATA[currentTab];
+      contentBox.innerHTML = list.map((item, idx) => `
+        <div class="item">
+          <div>${item.text}</div>
+          <div class="item-actions">
+            <button class="counter-btn" type="button" data-idx="${idx}" data-target="${item.target}">التكرار: <span class="c">0</span> / ${item.target}</button>
+            <button class="btn btn-outline" type="button" data-copy="${encodeURIComponent(item.text)}">نسخ</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    document.querySelectorAll(".tab").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        currentTab = btn.dataset.tab;
+        renderTab();
+      });
+    });
+
+    contentBox.addEventListener("click", async (e) => {
+      const counter = e.target.closest(".counter-btn");
+      if (counter) {
+        const span = counter.querySelector(".c");
+        span.textContent = String(Number(span.textContent) + 1);
+      }
+      const copyBtn = e.target.closest("[data-copy]");
+      if (copyBtn) {
+        const text = decodeURIComponent(copyBtn.dataset.copy);
+        try {
+          await navigator.clipboard.writeText(text);
+          copyBtn.textContent = "تم النسخ";
+          setTimeout(() => (copyBtn.textContent = "نسخ"), 1200);
+        } catch (_) {}
+      }
+    });
+
+    async function tryPlayStream() {
+      audio.src = STREAM_URLS[streamIndex];
+      radioStatus.textContent = "جاري الاتصال بالبث المباشر...";
+      try {
+        await audio.play();
+        isPlaying = true;
+        radioBtn.textContent = "إيقاف البث";
+        radioStatus.textContent = "يعمل الآن — بث إذاعة القرآن الكريم";
+      } catch (_) {
+        streamIndex += 1;
+        if (streamIndex < STREAM_URLS.length) {
+          return tryPlayStream();
+        }
+        streamIndex = 0;
+        isPlaying = false;
+        radioBtn.textContent = "تشغيل البث";
+        radioStatus.textContent = "تعذر التشغيل داخل الصفحة؛ استخدم زر (فتح في متصفح خارجي).";
+      }
+    }
+
+    radioBtn.addEventListener("click", () => {
+      if (!isPlaying) {
+        tryPlayStream();
+      } else {
+        audio.pause();
+        audio.removeAttribute("src");
+        isPlaying = false;
+        radioBtn.textContent = "تشغيل البث";
+        radioStatus.textContent = "تم إيقاف البث";
+      }
+    });
+
+    document.querySelectorAll(".tasbeeh-box [data-phrase]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.getElementById("tasbeehPhrase").textContent = btn.dataset.phrase;
+      });
+    });
+    document.getElementById("tasbeehAdd").addEventListener("click", () => {
+      tasbeehCount += 1;
+      document.getElementById("tasbeehCount").textContent = String(tasbeehCount);
+    });
+    document.getElementById("tasbeehReset").addEventListener("click", () => {
+      tasbeehCount = 0;
+      document.getElementById("tasbeehCount").textContent = "0";
+    });
+
+    renderTab();
+  </script>
+</body>
+</html>
